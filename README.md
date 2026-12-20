@@ -9,8 +9,10 @@
 ## Skills
 
 - **Languages:** Java, JavaScript, TypeScript, Python, C, SQL
-- **Web:** Angular, Node.js, Express, HTML5, CSS3, Bootstrap
+- **Web:** Angular, Node.js, Express, Flask, HTML5, CSS3, Bootstrap
+- **Desktop and build:** JavaFX, Maven
 - **Databases:** MySQL
+- **AI:** LLM integration (local models with Ollama, hosted LLM APIs)
 - **Tools:** Git, Linux
 - **Also:** distributed systems (Java RMI), concurrency, CTF / cybersecurity
 
@@ -33,7 +35,10 @@
 
 ## Projects
 
-- **Car Rental Agency (Java RMI):** a distributed client/server application with separate client and mechanic programs, role-based remote interfaces and a server that handles simultaneous requests safely. Tested with several clients at once, including two clients asking for the same car.
+- **[Car Rental Agency (Java RMI)](https://github.com/youssefmrabet701-stack/car-rental-rmi):** a distributed client/server application with separate client and mechanic programs, role-based remote interfaces and a server that handles simultaneous requests safely. Tested with several clients at once, including two clients asking for the same car. *Java, RMI, concurrency.*
+- **[BudgetWise](https://github.com/youssefmrabet701-stack/BudgetWise):** a desktop budget tracker with user accounts, a dashboard, and income and expense tracking. *Java 17, JavaFX, MySQL, Maven.*
+- **[Samma3ni](https://github.com/youssefmrabet701-stack/samma3ni):** a local AI chatbot that recommends music. It runs fully on your machine with a Qwen model through Ollama, a Flask backend and MusicBrainz data, with no cloud involved. *Python, Flask, JavaScript.*
+- **[M3akKoura](https://github.com/youssefmrabet701-stack/M3akKoura):** an automated pipeline that picks a trending football player, researches their career, finds highlight footage on YouTube and uses LLM and vision models to select the best goal moments. The research pipeline works end to end; rendering and workflow automation are in progress. *Python, LLM APIs, yt-dlp, ffmpeg.*
 
 ## Achievements
 
